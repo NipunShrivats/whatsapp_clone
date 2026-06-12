@@ -1,12 +1,15 @@
 import React from "react";
-import { Text, View } from "react-native";
+import { StyleSheet, Text } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 
 const Login = () => {
   return (
-    <View>
+    <SafeAreaView>
       <Text>Login</Text>
-    </View>
+    </SafeAreaView>
   );
 };
+
+const styles = StyleSheet.create({});
 
 export default Login;
